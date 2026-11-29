@@ -12,10 +12,7 @@ The analysis was applied to molecular dynamics simulations of TIP4P/Ice water. T
 
 For a molecular pair $i,j$, the dipolar angular factor is
 
-$\Delta_{ij}
-= 3(\hat{\mathbf d}_i \cdot \hat{\mathbf r}_{ij})
-    (\hat{\mathbf d}_j \cdot \hat{\mathbf r}_{ij})
-  - \hat{\mathbf d}_i \cdot \hat{\mathbf d}_j,$
+$\Delta_{ij} = 3(\hat{d}_i \cdot \hat{r}_{ij})(\hat{d}_j \cdot \hat{r}_{ij}) - \hat{d}_i \cdot \hat{d}_j$
 
 where $\hat{\mathbf d}_i$ and $\hat{\mathbf d}_j$ are unit vectors along the molecular dipoles. The vector $\mathbf r_{ij}$ joins the two molecular dipolar centres under the minimum-image convention. Its magnitude gives the pair distance $r_{ij}$, and its direction defines $\hat{\mathbf r}_{ij}$.
 
