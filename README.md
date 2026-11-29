@@ -9,8 +9,13 @@ This notebook analyzes how pair structure in polar liquids depends on the dipola
 The analysis was applied to molecular dynamics simulations of TIP4P/Ice water. The notebook can also be used for other polar liquids with precomputed dipolar-centre coordinates and molecular dipole vectors in cubic periodic boxes.
 
 ## Dipolar angular factor
+For a molecular pair i, j, the dipolar angular factor is given by
 
-For a molecular pair $`i,j`$, the dipolar angular factor is $`\Delta_{ij} = 3(\hat{d}_i \cdot \hat{r}_{ij})(\hat{d}_j \cdot \hat{r}_{ij}) - \hat{d}_i \cdot \hat{d}_j`$, where $`\hat{d}_i`$ and $`\hat{d}_j`$ are unit vectors along the molecular dipoles. The vector $`\mathbf{r}_{ij}`$ joins the two molecular dipolar centres under the minimum-image convention. Its magnitude gives the pair distance $`r_{ij}`$, and its direction defines $`\hat{r}_{ij}`$.
+```math
+\Delta_{ij} = 3(\hat{d}_i \cdot \hat{r}_{ij})(\hat{d}_j \cdot \hat{r}_{ij}) - \hat{d}_i \cdot \hat{d}_j
+```
+
+Here, d̂ᵢ and d̂ⱼ are unit vectors along the molecular dipoles. The minimum-image separation vector rᵢⱼ joins the two molecular dipolar centres. Its magnitude gives the pair distance, and its direction defines r̂ᵢⱼ.
 
 For TIP4P/Ice water, the dipolar centre is the midpoint between the positive charge centre, located halfway between the two hydrogen sites, and the negative charge site M.
 
